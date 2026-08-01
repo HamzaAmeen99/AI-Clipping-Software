@@ -1,0 +1,121 @@
+html, body {
+    margin: 0;
+    min-height: 100vh;
+    background: #031427;
+    color: white;
+    font-family: Inter, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Blue glow background */
+.hero-glow {
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1100px;
+    height: 800px;
+    background: radial-gradient(
+        circle,
+        rgba(0, 102, 255, 0.22) 0%,
+        rgba(0, 102, 255, 0.08) 40%,
+        transparent 75%
+    );
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Glassmorphism panel */
+.glass {
+    background: rgba(30, 41, 59, 0.65);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(135deg, #b3c5ff, #0066ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* NiceGUI input customization overrides */
+.q-field {
+    background: transparent !important;
+}
+
+.q-field__control {
+    background: transparent !important;
+}
+
+.q-field__native,
+.q-field__input {
+    color: white !important;
+    font-size: 16px;
+}
+
+.q-field__label {
+    color: rgba(255, 255, 255, 0.55) !important;
+}
+
+/* Layout helper classes */
+.badge-glow {
+    padding: 8px 16px;
+    border-radius: 9999px;
+    color: #93c5fd;
+    border: 1px solid #3b82f6;
+}
+
+.title-main {
+    font-size: 64px;
+    text-align: center;
+    margin: 0;
+    line-height: 1.1;
+    font-weight: 800;
+    max-width: 900px;
+}
+
+.sub-title {
+    color: #a7b6d7;
+    max-width: 700px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.url-input-container {
+    width: 900px;
+    max-width: 95%;
+    padding: 10px;
+    gap: 10px;
+}
+
+.btn-generate {
+    background: #0066ff;
+    color: white;
+    border-radius: 14px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.clip-card {
+    width: 270px;
+    padding: 16px;
+    align-items: center;
+    gap: 12px;
+}
+
+.clip-video {
+    width: 100%;
+    border-radius: 8px;
+    background: black;
+}
+
+.clip-meta-label {
+    color: #a7b6d7;
+    font-size: 14px;
+}
